@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-21T16:08:27.456Z",
+ "updatedAt": "2026-12-21T19:20:28.784Z",
  "windowStart": "2026-12-01",
  "windowEnd": "2027-05-31",
  "county": "Ulster",
  "counts": {
-  "events": 139,
-  "places": 104,
+  "events": 142,
+  "places": 429,
   "studios": 20,
   "sheetEvents": 0,
   "sheetPlaces": 0
